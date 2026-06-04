@@ -1,0 +1,28 @@
+{
+  "term": "Spring",
+  "year": "2026",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [],
+  "legacy_uid": "",
+  "instructors": {
+    "content": [],
+    "website": "pycon-talks-review"
+  },
+  "course_image": {
+    "content": "",
+    "website": "pycon-talks-review"
+  },
+  "course_title": "Pycon Talks Review",
+  "hide_download": false,
+  "mit_learn_topics": [],
+  "course_description": "What happened at pycon and openedx conf",
+  "department_numbers": [],
+  "extra_course_numbers": "",
+  "primary_course_number": "TALKS100",
+  "learning_resource_types": [],
+  "site_uid": "38fb361a-1fa8-46ab-a999-d8226a3e5982",
+  "site_short_id": "13.11-fall-2026",
+  "site_url_path": "courses/talks100-pycon-talks-review-spring-2026"
+}
